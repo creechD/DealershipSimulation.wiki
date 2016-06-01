@@ -1,0 +1,2 @@
+# Overview
+Customers are the lifeblood of the dealership, without customers the dealership will not sell and vehicles.  Each customer has their own preferences and limits; some want large SUVs, while others are looking for an electric car, it is the salesperson's job to discover what the customer actually wants and to get the most money out of them.  Sometimes, customers come in looking for a vehicle that is outside of their price range and it's the salesperson's job to get them into a vehicle they actually want. 

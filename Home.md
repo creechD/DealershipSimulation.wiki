@@ -10,4 +10,4 @@ This is the program that runs the simulation.  It defines all of the variables u
 Each agent has a timer built in to determine whether or not it can preform an action.  Currently, both customers and salespeople move once every 2 seconds (built into their class), and the dealership can only spawn a new customer once ever 2 seconds too.
 
 # stateMachine.py
-This is the brain of each agent.    The main work horse is the function (`think).  ('think) tells each agent to preform any actions associated with a 
+This is the brain of each agent.  The main work horse is the function (`think).  ('think) tells each agent to preform any actions associated with a 

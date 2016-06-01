@@ -28,7 +28,7 @@ These are ideas for customer attributes that should be added.
 # States
 States govern what the customer can currently do.
 
-## State Progression
+###State Progression
 This is the sequence and requirements for going between states.  It also includes which states each state can go to.
 
 ###Idle

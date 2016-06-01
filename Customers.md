@@ -14,19 +14,31 @@ Customers are the lifeblood of the dealership, without customers the dealership 
 
 `entered_store` This is the time on the game clock when the customer entered the store.
 
-`timeLimit` This is how many game seconds the customer can stand being in the store.
+`timeLimit` This is how many game seconds the customer can stand being in the store.  TODO: Make transitioning between states effect this variable, e.g. when a salesperson engages with the customer, that could add time.
+
+###Future Attributes to Code
+These are ideas for customer attributes that should be added.
+
+`budget` and `budget_sd` This is how much money the customer expects to pay and it's standard deviation (sd). The SD is included so that it can be harder to get the customer to agree on a higher price.
 
 # States
 States govern what the customer can currently do.
 
-##Idle
+## State Progression
+This is the sequence and requirements for going between states.  It also includes which states each state can go to.
+
+###Idle
 The customer is standing around the store determining whether or not to leave.
 
-##Shopping
+Goes to:
+1. Shopping - Criteria: Random chance (50%)
+2. Left - Criteria: Failed Shopping check and when the customer is over their `timeLimit`
+
+###Shopping
 The customer is actively looking at cars, ready for a salesperson to engage them.
 
-##Engaged
+###Engaged
 The customer is engaged with a salesperson starting to talk about what kind of vehicle they are interested in.
 
-##Left
+###Left
 The customer has left the store.

@@ -31,8 +31,8 @@ This is the sequence and requirements for going between states.  It also include
 The customer is standing around the store determining whether or not to leave.
 
 Goes to:
-1. Shopping - Criteria: Random chance (50%)
-2. Left - Criteria: Failed Shopping check and when the customer is over their `timeLimit`
+    1. Shopping - Criteria: Random chance (50%)
+    2. Left - Criteria: Failed Shopping check and when the customer is over their `timeLimit`
 
 ###Shopping
 The customer is actively looking at cars, ready for a salesperson to engage them.

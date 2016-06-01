@@ -1,0 +1,1 @@
+The dealership class is where everything is saved.  

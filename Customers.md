@@ -32,8 +32,8 @@ The customer is standing around the store determining whether or not to leave.
 
 Goes to:
 
-    - Shopping - Criteria: Random chance (50%)
-    - Left - Criteria: Failed Shopping check and when the customer is over their `timeLimit`
+- Shopping - Criteria: Random chance (50%)
+- Left - Criteria: Failed Shopping check and when the customer is over their `timeLimit`
 
 ###Shopping
 The customer is actively looking at cars, ready for a salesperson to engage them.

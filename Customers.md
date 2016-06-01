@@ -2,7 +2,7 @@
 Customers are the lifeblood of the dealership, without customers the dealership will not sell and vehicles.  Each customer has their own preferences and limits; some want large SUVs, while others are looking for an electric car, it is the salesperson's job to discover what the customer actually wants and to get the most money out of them.  Sometimes, customers come in looking for a vehicle that is outside of their price range and it's the salesperson's job to get them into a vehicle they actually want. 
 
 # Attributes
-`prefered_sp` Sometimes customers already have a salesperson in mind before going to the dealership (either from word of mouth or from prior experience).  (word of mouth can be from a prior customer getting a great deal on a vehicle and then telling their friends)
+`preferred_sp` Sometimes customers already have a salesperson in mind before going to the dealership (either from word of mouth or from prior experience).  (word of mouth can be from a prior customer getting a great deal on a vehicle and then telling their friends)
 
 `engaged_sp` This indicates whether or not the customer is engaged with a salesperson.  Salespeople will try to engage customers that are not currently engaged with someone else, i.e. a salesperson isn't going to steal a customer from another salesperson.
 
@@ -21,6 +21,10 @@ These are ideas for customer attributes that should be added.
 
 `budget` and `budget_sd` This is how much money the customer expects to pay and it's standard deviation (sd). The SD is included so that it can be harder to get the customer to agree on a higher price.
 
+`interested_vehicles` This would be an order set of vehicles that the customer is interested in purchasing.
+
+`initial_vehicle` This is the vehicle that the customer comes into the dealership wanting to purchase. (I wonder if a vehicle class could be created to be shared between these interested vehicles and inventory...)
+
 # States
 States govern what the customer can currently do.
 
@@ -38,8 +42,13 @@ Goes to:
 ###Shopping
 The customer is actively looking at cars, ready for a salesperson to engage them.
 
+Goes to:
+
+- Idle - Criteria: Random chance (20%)
+- Engaged - Criteria: Random chance (40%) and if a salesperson is near by.  The random chance is increased to 60% if the customer's preferred salesman is the one near by.
+
 ###Engaged
-The customer is engaged with a salesperson starting to talk about what kind of vehicle they are interested in.
+The customer is engaged with a salesperson starting to talk about what kind of vehicle they are interested in.  A good salesperson will bring the customer over to their desk to talk more about the car that the customer is looking for.  
 
 ###Left
-The customer has left the store.
+The customer has left the store.  Eventually, customers that have left the store should be able to come back in (through something like an email from a salesperson).  That system, managing and generating leads, needs to be developed.
